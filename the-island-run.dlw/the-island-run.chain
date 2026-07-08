@@ -4,6 +4,6 @@ slug  : the-island-run
 seal  : 8c81a28c8805ce86b82a2ba38b930d0fe1987706e16fc6e3a54e9ab35b598216
 prev  : 846ef20a2e46925282aa33c2ad67a4714c30fd54849d50e6fddfd0fc81cbe6cf
 link  : 88cec359cdf65e9c167269e62d6059c9ec2cd672eeac2a73cc1fe4e6e495841b
-head  : 3447d3a0533aaf1e29a8bdc67a9774884fb3ae9dbc8a17064b7a008ca3c4ec90
+head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
