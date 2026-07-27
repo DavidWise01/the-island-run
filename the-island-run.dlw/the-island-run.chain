@@ -2,8 +2,8 @@ ROOT0-DLW-CHAIN-v1
 index : 1071
 slug  : the-island-run
 seal  : 8c81a28c8805ce86b82a2ba38b930d0fe1987706e16fc6e3a54e9ab35b598216
-prev  : 846ef20a2e46925282aa33c2ad67a4714c30fd54849d50e6fddfd0fc81cbe6cf
-link  : 88cec359cdf65e9c167269e62d6059c9ec2cd672eeac2a73cc1fe4e6e495841b
-head  : 13f9ace173ef2e60af38912ba329b4afcb5a38b84a0e4495e8d30327f8c99cc2
+prev  : dfed8333ddfa73376763219be3199a3ca08a23eab252ee2f408040930eb56395
+link  : afde351dd06dcb78c45f49b86374a3682a5580ab4431b5720c85dd15aed4d7a5
+head  : c4d41afeaef76470528856d54d86cf480a0e1c2fc8ebc60fbb9eb8e442585f2b
 
 — the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
